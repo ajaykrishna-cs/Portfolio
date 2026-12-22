@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #F5F6FA;
+  --color-canvas-ice: #E9EFFD;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #E7EAF1;
+  --color-navy: #122044;
+  --color-navy-deep: #0E1936;
+  --color-navy-elevated: #192C5E;
+  --color-cobalt: #2455F4;
+  --color-cobalt-bright: #3F6DF6;
+  --color-cyan: #18B6E8;
+  --color-violet: #6D5EF9;
+  --color-muted: #6C768C;
+  --color-muted-light: #B8C7E6;
+
+  --color-line-light: rgba(16, 24, 43, 0.1);
+  --color-line-light-strong: rgba(16, 24, 43, 0.2);
+  --color-line-dark: rgba(245, 246, 250, 0.12);
+  --color-line-dark-strong: rgba(245, 246, 250, 0.24);
+
+  --font-display: var(--font-space-grotesk), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-navy);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-navy);
+    min-height: 100vh;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: rgba(36, 85, 244, 0.18);
+    color: #10182B;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cobalt);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Fine architectural grid patterns */
+.bg-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(16, 24, 43, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 24, 43, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(245, 246, 250, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 246, 250, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle tactile grain overlay */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
+
+/* Sleek studio scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F6FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(16, 24, 43, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(36, 85, 244, 0.65);
+}
+
+/* Directional architectural underline micro-interaction */
+.link-underline {
+  position: relative;
+}
+
+.link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.link-underline:hover::after,
+.link-underline:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Specular diagonal light reflection sweep on buttons & media frames */
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -110%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.btn-sheen:hover::before {
+  transform: translateX(360%) skewX(-18deg);
+}
+
+/* Living gradient flow for hero & display accent words */
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gradient-flow-text {
+  background-size: 200% auto;
+  animation: gradientFlow 8s ease-in-out infinite;
+}
+
+/* Subtle animated gradient shift for hero ambient aura */
+@keyframes auraDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(2%, -2%, 0) scale(1.04);
+  }
+}
+
+.animate-aura-slow {
+  animation: auraDrift 16s ease-in-out infinite;
+}
+
+/* Gentle analytical scanline sweep for Degeneric rig */
+@keyframes opticalScan {
+  0% {
+    transform: translateY(-10%);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.85;
+  }
+  82% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(420%);
+    opacity: 0;
+  }
+}
+
+.animate-optical-scan {
+  animation: opticalScan 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-aura-slow,
+  .gradient-flow-text,
+  .animate-optical-scan {
+    animation: none;
+  }
+
+  .btn-sheen::before,
+  .link-underline::after {
+    transition: none;
+  }
+}
