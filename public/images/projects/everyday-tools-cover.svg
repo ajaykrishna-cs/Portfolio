@@ -1,0 +1,57 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="etBg" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F6FA" />
+      <stop offset="100%" stop-color="#E7EAF1" />
+    </linearGradient>
+    <linearGradient id="etCobalt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2455F4" />
+      <stop offset="100%" stop-color="#18B6E8" />
+    </linearGradient>
+    <pattern id="etGrid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#10182B" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#etBg)" />
+  <rect width="1600" height="1000" fill="url(#etGrid)" />
+
+  <!-- 5 x 5 precision utility matrix -->
+  <g transform="translate(480, 180)">
+    <rect x="0" y="0" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="132" y="0" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="264" y="0" width="112" height="112" rx="20" fill="#2455F4" fill-opacity="0.12" stroke="#2455F4" stroke-opacity="0.45" />
+    <rect x="396" y="0" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="528" y="0" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+
+    <rect x="0" y="132" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="132" y="132" width="112" height="112" rx="20" fill="#10182B" />
+    <rect x="264" y="132" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="396" y="132" width="112" height="112" rx="20" fill="#18B6E8" fill-opacity="0.18" stroke="#18B6E8" stroke-opacity="0.5" />
+    <rect x="528" y="132" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+
+    <rect x="0" y="264" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="132" y="264" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="264" y="264" width="112" height="112" rx="20" fill="url(#etCobalt)" />
+    <rect x="396" y="264" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="528" y="264" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+
+    <rect x="0" y="396" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="132" y="396" width="112" height="112" rx="20" fill="#6D5EF9" fill-opacity="0.14" stroke="#6D5EF9" stroke-opacity="0.45" />
+    <rect x="264" y="396" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="396" y="396" width="112" height="112" rx="20" fill="#10182B" />
+    <rect x="528" y="396" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+
+    <rect x="0" y="528" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="132" y="528" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="264" y="528" width="112" height="112" rx="20" fill="#2455F4" fill-opacity="0.12" stroke="#2455F4" stroke-opacity="0.4" />
+    <rect x="396" y="528" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+    <rect x="528" y="528" width="112" height="112" rx="20" fill="#FFFFFF" stroke="#10182B" stroke-opacity="0.1" />
+
+    <circle cx="320" cy="320" r="16" fill="#FFFFFF" />
+    <circle cx="188" cy="188" r="8" fill="#18B6E8" />
+    <circle cx="452" cy="452" r="8" fill="#2455F4" />
+  </g>
+
+  <text x="120" y="920" fill="#10182B" fill-opacity="0.58" font-family="monospace" font-size="18" letter-spacing="4">02 // EVERYDAY TOOLS</text>
+  <text x="1480" y="920" text-anchor="end" fill="#2455F4" font-family="monospace" font-size="18" letter-spacing="3">25 WEB UTILITIES</text>
+</svg>

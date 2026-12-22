@@ -1,0 +1,43 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="degBg" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10182B" />
+      <stop offset="55%" stop-color="#142142" />
+      <stop offset="100%" stop-color="#0D1426" />
+    </linearGradient>
+    <radialGradient id="degCobaltGlow" cx="55%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#2455F4" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#18B6E8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#10182B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="degBeam" x1="280" y1="500" x2="1320" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2455F4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#18B6E8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#6D5EF9" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="degGrid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#F5F6FA" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#degBg)" />
+  <rect width="1600" height="1000" fill="url(#degGrid)" />
+  <rect width="1600" height="1000" fill="url(#degCobaltGlow)" />
+
+  <!-- Architectural evaluation frame -->
+  <rect x="140" y="130" width="1320" height="740" rx="28" fill="#10182B" fill-opacity="0.65" stroke="#F5F6FA" stroke-opacity="0.16" stroke-width="1.5" />
+  <rect x="190" y="185" width="1220" height="74" rx="14" fill="#16213A" stroke="#2455F4" stroke-opacity="0.45" />
+  <rect x="190" y="290" width="590" height="520" rx="18" fill="#16213A" fill-opacity="0.85" stroke="#F5F6FA" stroke-opacity="0.12" />
+  <rect x="815" y="290" width="595" height="245" rx="18" fill="#2455F4" fill-opacity="0.22" stroke="#18B6E8" stroke-opacity="0.55" />
+  <rect x="815" y="565" width="595" height="245" rx="18" fill="#16213A" fill-opacity="0.85" stroke="#F5F6FA" stroke-opacity="0.12" />
+
+  <!-- Optical inspection rings -->
+  <circle cx="800" cy="500" r="240" stroke="#2455F4" stroke-opacity="0.45" stroke-width="1.5" />
+  <circle cx="800" cy="500" r="165" stroke="#18B6E8" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="10 8" />
+  <circle cx="800" cy="500" r="18" fill="#2455F4" stroke="#F5F6FA" stroke-width="2" />
+
+  <!-- Active evaluation scanline -->
+  <line x1="220" y1="500" x2="1380" y2="500" stroke="url(#degBeam)" stroke-width="3" />
+
+  <text x="220" y="228" fill="#F5F6FA" fill-opacity="0.72" font-family="monospace" font-size="18" letter-spacing="4">01 // DEGENERIC — DESIGN INTELLIGENCE</text>
+  <text x="1370" y="228" text-anchor="end" fill="#18B6E8" font-family="monospace" font-size="16" letter-spacing="3">ANALYSIS ENGINE</text>
+</svg>

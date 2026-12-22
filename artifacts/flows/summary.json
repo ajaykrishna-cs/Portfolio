@@ -1,0 +1,18 @@
+{
+  "scrollYAfterReverse": 0,
+  "bottomProgress": 2,
+  "reducedMotion": true,
+  "fallback": {
+    "canvases": 0,
+    "hasFallback": false,
+    "hasHeadline": true
+  },
+  "externalLinks": [
+    "https://github.com/ajaykrishna-cs",
+    "https://github.com/ajaykrishna-cs/Degeneric",
+    "https://github.com/ajaykrishna-cs/Everday-Tools",
+    "https://everday-tools.netlify.app/",
+    "https://www.linkedin.com"
+  ],
+  "consoleErrors": []
+}
